@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/WEXP-dev/.github/main/profile/assets/wexp-avatar.png" width="112" height="112" alt="WEXP Open Frame mark" align="right" />
 
+
+
 # WEXP — Witnessability Exploration
 
 **Research and engineering for witnessable systems.**
