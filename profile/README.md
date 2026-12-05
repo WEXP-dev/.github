@@ -36,3 +36,17 @@ Specifications, implementations and experimental results carry distinct authorit
 [Witnessability.io](https://witnessability.io) · [WEXP.dev](https://wexp.dev)
 
 For the previous technical profile, see the [historical snapshot](https://github.com/WEXP-dev/.github/blob/main/profile/archive/README-before-2026-12-05.md). It is retained for provenance, not as a current status report.
+
+## Rights and names
+
+Each linked publication, specification, software repository and data
+artifact retains its own applicable licence and notices. This profile
+does not extend those terms to other material or grant rights in names,
+logos or project marks. Existing permissions and lawful descriptive
+references remain unaffected.
+
+The WEXP Open Frame mark and the WEXP name are distinct from the
+licensing of the Core and Coverage specifications and their tooling.
+
+A GitHub Verified domain indicates GitHub's domain-control verification;
+it does not certify a product, a claim, or conformance to a specification.
