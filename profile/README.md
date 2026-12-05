@@ -4,6 +4,8 @@
  
 # WEXP — Witnessability Exploration
 
+
+
 **Research and engineering for witnessable systems.**
 
 WEXP explores how actions performed by software, AI agents and distributed systems can be witnessed, how evidence can be preserved and evaluated, and what claims that evidence supports. Our work connects [Witnessability](https://witnessability.io) with technical specifications, reproducible experiments and interoperability studies.
