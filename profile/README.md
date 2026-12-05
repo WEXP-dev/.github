@@ -1,10 +1,11 @@
-<img src="https://raw.githubusercontent.com/WEXP-dev/.github/main/profile/assets/wexp-avatar.png" width="112" height="112" alt="WEXP Open Frame mark" align="right" />
- 
- 
- 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEXP-dev/.github/main/profile/assets/wexp-avatar-v3-dark.svg" />
+    <img src="https://raw.githubusercontent.com/WEXP-dev/.github/main/profile/assets/wexp-avatar-v3-light.svg" width="112" height="112" alt="WEXP Open Frame mark" />
+  </picture>
+</p>
+
 # WEXP — Witnessability Exploration
-
-
 
 **Research and engineering for witnessable systems.**
 
