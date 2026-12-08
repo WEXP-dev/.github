@@ -23,7 +23,7 @@ Both are individual Internet-Drafts, not Internet Standards. Posting does not es
 - [Core specification and publication history](https://github.com/WEXP-dev/wexp-appraisal-core-spec), [Coverage publication history](https://github.com/WEXP-dev/wexp-coverage-spec).
 - [Versioned corpora and logical checks](https://github.com/WEXP-dev/wexp-vectors).
 - [Reference tooling](https://github.com/WEXP-dev/wexp-ref), [comparison and reproduction records](https://github.com/WEXP-dev/wexp-check).
-- [Versioned interoperability experiments](https://github.com/WEXP-dev/wexp-interop#experimental-records).
+- [Versioned interoperability experiments and evidence appraisal studies](https://github.com/WEXP-dev/wexp-interop).
 - [Experimental interoperability lab](https://github.com/WEXP-dev/interop-test-lab) and [synthetic counterparty](https://github.com/WEXP-dev/interop-test-subject).
 - [Verdict Record checker](https://github.com/WEXP-dev/verdict-record-checker) — experimental evaluation of an external specification.
 
